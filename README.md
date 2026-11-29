@@ -1,4 +1,8 @@
-## Hi there 👋
+Hello,
+
+My name is Jonathan, I'm working towards being a software engineer based in the United States.
+
+I'm in the process of learning C++ and Luau for software/game development!
 
 <!--
 **Jonathanthetarnished/Jonathanthetarnished** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
